@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "POLARIS AI Demo",
+    "version": "0.1",
+    "description": "Demo extension to call local POLARIS backend /analyze and show improved_text.",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "http://localhost:8000/*"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "POLARIS AI"
+    }
+}
